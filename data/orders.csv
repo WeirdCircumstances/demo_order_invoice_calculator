@@ -1,0 +1,5 @@
+id;quantity;unitPrice;premium;country
+A001;2;12.50;false;DE
+A002;5;24.00;true;DE
+A003;3;20.00;false;DE
+A004;1;10.00;true;DE
